@@ -1,0 +1,182 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#f4f4f4;
+color:#333;
+line-height:1.6;
+}
+
+/* MENÚ */
+
+.menu{
+background:#1e3a8a;
+padding:15px;
+text-align:center;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+.menu a:hover
+
+/* ENCABEZADO */
+
+header{
+width:90%;
+max-width:1000px;
+margin:30px auto;
+padding:40px;
+
+```
+background:white;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+
+text-align:center;
+```
+
+}
+
+header h1{
+color:#1e3a8a;
+margin-bottom:20px;
+}
+
+header img{
+display:block;
+margin:0 auto 20px auto;
+
+```
+width:180px;
+height:180px;
+
+border-radius:50%;
+object-fit:cover;
+
+border:4px solid #1e3a8a;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+```
+
+}
+
+.datos-personales{
+text-align:center;
+}
+
+.datos-personales p{
+margin:8px 0;
+font-size:18px;
+}
+
+/* CONTENIDO */
+
+main{
+width:90%;
+max-width:1000px;
+margin:auto;
+}
+
+section{
+background:white;
+margin:20px 0;
+padding:25px;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2{
+margin-bottom:15px;
+color:#1e3a8a;
+}
+
+ul{
+padding-left:25px;
+}
+
+li{
+margin-bottom:10px;
+}
+
+/* FORMULARIO */
+
+form{
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+input,
+textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:16px;
+}
+
+fieldset{
+padding:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+fieldset label{
+display:block;
+margin:8px 0;
+}
+
+button{
+background:#1e3a8a;
+color:white;
+border:none;
+padding:12px;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+```
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+header{
+    width:95%;
+    padding:25px;
+}
+
+header h1{
+    font-size:28px;
+}
+
+header img{
+    width:140px;
+    height:140px;
+}
+
+.datos-personales p{
+    font-size:16px;
+}
+
+section{
+    padding:15px;
+}
+```
+
+}

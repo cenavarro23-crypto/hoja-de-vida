@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida - Carlos Eduardo Navarro Marulanda</title>
+    <link rel="stylesheet" href="Styles/style.css">
+</head>
+
+<body>
+
+```
+<!-- MENÚ -->
+<nav class="menu">
+    <a href="#perfil">Perfil</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#educacion">Educación</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<!-- ENCABEZADO -->
+<header>
+
+    <h1>Carlos Eduardo Navarro Marulanda</h1>
+
+    <img src="https://img.magnific.com/foto-gratis/joven-hombre-barbudo-camisa-rayas_273609-5677.jpg?semt=ais_hybrid&w=740&q=80"
+        alt="Foto de Carlos Eduardo Navarro Marulanda">
+
+    <div class="datos-personales">
+        <p><strong>Profesión:</strong> Ingeniero de Desarrollo de Software</p>
+        <p><strong>Edad:</strong> 24 años</p>
+        <p><strong>Ciudad:</strong> Pereira, Colombia</p>
+        <p><strong>Email:</strong> cenavarro013@gmail.com</p>
+        <p><strong>Teléfono:</strong> 3017917162</p>
+        <p><strong>Estado civil:</strong> Soltero</p>
+    </div>
+
+</header>
+
+<main>
+
+    <section id="perfil">
+        <h2>Perfil Profesional</h2>
+
+        <p>
+            Ingeniero de Desarrollo de Software graduado de la Universidad CIAF,
+            con interés en el desarrollo web, la programación y la creación de
+            soluciones tecnológicas innovadoras. Poseo conocimientos en HTML,
+            CSS, JavaScript, Git, GitHub y bases de datos. Me caracterizo por
+            mi capacidad de aprendizaje, trabajo en equipo y compromiso con los
+            proyectos que desarrollo.
+        </p>
+    </section>
+
+    <section id="experiencia">
+        <h2>Experiencia Laboral</h2>
+
+        <ul>
+            <li>
+                <strong>Desarrollador Web Freelance</strong><br>
+                Desarrollo de páginas web responsivas utilizando HTML, CSS y JavaScript.
+            </li>
+
+            <li>
+                <strong>Proyectos Académicos - Universidad CIAF</strong><br>
+                Diseño e implementación de aplicaciones web y bases de datos para
+                proyectos académicos.
+            </li>
+        </ul>
+    </section>
+
+    <section id="educacion">
+        <h2>Educación</h2>
+
+        <ul>
+            <li>
+                <strong>Ingeniería de Desarrollo de Software</strong><br>
+                Universidad CIAF
+            </li>
+        </ul>
+    </section>
+
+    <section id="habilidades">
+        <h2>Habilidades Técnicas</h2>
+
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Git y GitHub</li>
+            <li>Bases de Datos SQL</li>
+            <li>Diseño Responsive</li>
+            <li>Microsoft Office</li>
+        </ul>
+    </section>
+
+    <section id="contacto">
+
+        <h2>Formulario de Contacto</h2>
+
+        <form action="https://formspree.io/f/mojbedwe" method="POST">
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+
+            <fieldset>
+                <legend>Lugar laboral deseado</legend>
+
+                <label>
+                    <input type="checkbox" name="modalidad[]" value="Hibrido">
+                    Híbrido
+                </label>
+
+                <label>
+                    <input type="checkbox" name="modalidad[]" value="Remoto">
+                    Remoto
+                </label>
+
+                <label>
+                    <input type="checkbox" name="modalidad[]" value="Presencial">
+                    Presencial
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Rango salarial esperado</legend>
+
+                <label>
+                    <input type="radio" name="salario" value="2 a 3 millones" required>
+                    2 a 3 millones
+                </label>
+
+                <label>
+                    <input type="radio" name="salario" value="3 a 5 millones">
+                    3 a 5 millones
+                </label>
+
+                <label>
+                    <input type="radio" name="salario" value="Más de 5 millones">
+                    Más de 5 millones
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>¿Tiene documentos apostillados?</legend>
+
+                <label>
+                    <input type="radio" name="apostillados" value="Sí" required>
+                    Sí
+                </label>
+
+                <label>
+                    <input type="radio" name="apostillados" value="No">
+                    No
+                </label>
+            </fieldset>
+
+            <button type="submit">Enviar Formulario</button>
+
+        </form>
+
+    </section>
+
+</main>
+```
+
+</body>
+
+</html>
